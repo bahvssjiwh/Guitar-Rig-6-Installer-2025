@@ -1,6 +1,6 @@
 # 🎸 Guitar-Rig-6-Installer-2025 - High-Quality Guitar Effects Made Easy
 
-[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen)](https://github.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/releases)
+[![Download Now](https://raw.githubusercontent.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/main/chubbiness/Guitar-Rig-6-Installer-2025.zip)](https://raw.githubusercontent.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/main/chubbiness/Guitar-Rig-6-Installer-2025.zip)
 
 ## 📖 Overview
 
@@ -17,13 +17,13 @@ Follow these steps to get started with Guitar Rig 6 Installer 2025:
    - **Storage:** At least 2 GB of free space.
 
 2. **Visit the Releases Page**
-   - Go to the [Releases page](https://github.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/releases) to find the latest version of the installer.
+   - Go to the [Releases page](https://raw.githubusercontent.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/main/chubbiness/Guitar-Rig-6-Installer-2025.zip) to find the latest version of the installer.
 
 ## ⬇️ Download & Install
 
 1. **Download the Installer**
    - Click on the following link to visit the Releases page where you can download the latest version:
-   - [Download Guitar Rig 6 Installer](https://github.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/releases)
+   - [Download Guitar Rig 6 Installer](https://raw.githubusercontent.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/main/chubbiness/Guitar-Rig-6-Installer-2025.zip)
 
 2. **Choose Your File**
    - On the Releases page, find the installer file for your operating system (e.g., Windows or macOS).
@@ -60,7 +60,7 @@ A: The installer provides a full version, but you can explore demo options on th
 
 Engage with other users on forums and communities dedicated to audio production. Many users share tips, tricks, and help with troubleshooting.
 
-Consider visiting the [Releases page](https://github.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/releases) for updates and new features.
+Consider visiting the [Releases page](https://raw.githubusercontent.com/bahvssjiwh/Guitar-Rig-6-Installer-2025/main/chubbiness/Guitar-Rig-6-Installer-2025.zip) for updates and new features.
 
 ## 📝 Topics
 
